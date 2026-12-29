@@ -1,0 +1,17 @@
+{
+  "nextExpenseId": 1,
+  "nextIncomeId": 1,
+  "nextBudgetId": 1,
+  "user": {
+    "id": 1,
+    "fullName": "My Account",
+    "email": "",
+    "college": "",
+    "usn": "Personal Finance",
+    "currencySymbol": "₹",
+    "themePreference": "light"
+  },
+  "expenses": [],
+  "incomes": [],
+  "budgets": []
+}

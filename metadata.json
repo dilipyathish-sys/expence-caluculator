@@ -1,0 +1,8 @@
+{
+  "name": "Remix Monthly Expenditure Tracker",
+  "description": "Complete personal finance tracker with dashboard, expenses, income, budgets, Chart.js analytics, CSV exports, and downloadable Java 17 Spring Boot + H2 Maven project ZIP.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
